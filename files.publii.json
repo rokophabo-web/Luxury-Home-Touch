@@ -32,7 +32,7 @@
     {
         "path": "/adding-timeless-character-to-your-home-through-thoughtful-interior-details/index.html",
         "type": "file",
-        "md5": "06ba04d560a9c528309c9224d7d091da"
+        "md5": "9f606007ea9ef96604410a41252244a9"
     },
     {
         "path": "antique-brass-hardware-timeless-details-for-elegant-interiors",
@@ -127,7 +127,7 @@
     {
         "path": "/authors/villa-and-mansion-decor/index.html",
         "type": "file",
-        "md5": "b2093b56a57215b2fede761b49371827"
+        "md5": "fd84b4dc510bd1297a2bbde7d0640252"
     },
     {
         "path": "authors/villa-and-mansion-decor/page",
@@ -142,7 +142,7 @@
     {
         "path": "/authors/villa-and-mansion-decor/page/2/index.html",
         "type": "file",
-        "md5": "a2964f67f43ea76c71a6b3e05b9baca3"
+        "md5": "727eb55016263435b2bd8fb764831f46"
     },
     {
         "path": "authors/villa-and-mansion-decor/page/3",
@@ -152,7 +152,37 @@
     {
         "path": "/authors/villa-and-mansion-decor/page/3/index.html",
         "type": "file",
-        "md5": "536810c0597dbc6651ddae7dee513a0a"
+        "md5": "a2a46813e2a70138ff08831bd4e70d52"
+    },
+    {
+        "path": "authors/villa-and-mansion-decor/page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/villa-and-mansion-decor/page/4/index.html",
+        "type": "file",
+        "md5": "63519fd86aec1590ca637d46238ae025"
+    },
+    {
+        "path": "bringing-timeless-elegance-and-artistic-detail-to-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/bringing-timeless-elegance-and-artistic-detail-to-your-home/index.html",
+        "type": "file",
+        "md5": "4a903dae0a76d855d828dde5c91e6b88"
+    },
+    {
+        "path": "bringing-timeless-luxury-and-elegance-to-interior-design",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/bringing-timeless-luxury-and-elegance-to-interior-design/index.html",
+        "type": "file",
+        "md5": "b47b6745e483b91058e3970f9671217e"
     },
     {
         "path": "contact-us",
@@ -212,7 +242,7 @@
     {
         "path": "/creating-timeless-interiors-through-thoughtful-decorative-details/index.html",
         "type": "file",
-        "md5": "e43dddcfa17216304219ffe571d4f3cf"
+        "md5": "0e85b029a8d843f823da772e735b2643"
     },
     {
         "path": "creative-ideas-to-make-your-interior-feel-elegant-and-inviting",
@@ -287,12 +317,32 @@
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "95807ec8c583d0b82a611d832a09d105"
+        "md5": "83568a115bc289581a9e77e9f33b6be6"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "ec1dac5a77c670b8a7ee8d8ecc0d05be"
+        "md5": "56e03033cbf633c87a07d4359796ca87"
+    },
+    {
+        "path": "grand-foyers-creating-an-impressive-and-welcoming-home-entrance",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/grand-foyers-creating-an-impressive-and-welcoming-home-entrance/index.html",
+        "type": "file",
+        "md5": "adfec80926aa0c4e9ec8fa1db08c8c41"
+    },
+    {
+        "path": "herringbone-flooring-a-timeless-design-for-elegant-and-modern-interiors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/herringbone-flooring-a-timeless-design-for-elegant-and-modern-interiors/index.html",
+        "type": "file",
+        "md5": "ab62f75afee9db277e45f3e0a4d065e5"
     },
     {
         "path": "high-ceiling-styling-elegant-ideas-for-creating-a-spacious-and-luxurious-home",
@@ -317,7 +367,7 @@
     {
         "path": "index.html",
         "type": "file",
-        "md5": "eef9997df01946dbba45db8e84db8b50"
+        "md5": "3226618a63153bd197958712cd208b35"
     },
     {
         "path": "italian-marble-tiles-elegant-flooring-for-luxurious-and-timeless-interiors",
@@ -2310,6 +2360,231 @@
         "md5": "a2b77963d24bdf82802d46c23e065f27"
     },
     {
+        "path": "media/posts/37",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/37/images-2026-12-08T192358.493.jpg",
+        "type": "file",
+        "md5": "fc75a4aa8c5940b3b518cef8a5f3e7b9"
+    },
+    {
+        "path": "/media/posts/37/images-2026-12-08T192413.282.jpg",
+        "type": "file",
+        "md5": "37891eb5c1bb6cf24ae16720aa27ada4"
+    },
+    {
+        "path": "media/posts/37/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-08T192358.493-2xl.jpg",
+        "type": "file",
+        "md5": "476795d947ab9c6e09f33a180100a4cf"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-08T192358.493-lg.jpg",
+        "type": "file",
+        "md5": "476795d947ab9c6e09f33a180100a4cf"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-08T192358.493-md.jpg",
+        "type": "file",
+        "md5": "476795d947ab9c6e09f33a180100a4cf"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-08T192358.493-sm.jpg",
+        "type": "file",
+        "md5": "476795d947ab9c6e09f33a180100a4cf"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-08T192358.493-sm2.jpg",
+        "type": "file",
+        "md5": "11d70f2746a4975a0bcc157f250e5436"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-08T192358.493-xl.jpg",
+        "type": "file",
+        "md5": "476795d947ab9c6e09f33a180100a4cf"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-08T192358.493-xs.jpg",
+        "type": "file",
+        "md5": "3ad8f19f66e32d9f06e583c1d15f2262"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-08T192413.282-lg.jpg",
+        "type": "file",
+        "md5": "50091fe56ed29a4ee29001d68399d26e"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-08T192413.282-md.jpg",
+        "type": "file",
+        "md5": "50091fe56ed29a4ee29001d68399d26e"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-08T192413.282-sm.jpg",
+        "type": "file",
+        "md5": "2e19f23830b08167f9eb3ace44a015b3"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-08T192413.282-xs.jpg",
+        "type": "file",
+        "md5": "9858dc2f01b7c14dd0ec38bf0d815437"
+    },
+    {
+        "path": "media/posts/38",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/38/images-2026-12-08T192924.214.jpg",
+        "type": "file",
+        "md5": "472336b0c76e156d9a9c6f97470b88e2"
+    },
+    {
+        "path": "/media/posts/38/images-2026-12-08T192931.858.jpg",
+        "type": "file",
+        "md5": "a3056b5f80eb8ab74662023dafec1a9b"
+    },
+    {
+        "path": "media/posts/38/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/38/responsive/images-2026-12-08T192924.214-2xl.jpg",
+        "type": "file",
+        "md5": "3945695f9b7e03f699e243577054d91f"
+    },
+    {
+        "path": "/media/posts/38/responsive/images-2026-12-08T192924.214-lg.jpg",
+        "type": "file",
+        "md5": "3945695f9b7e03f699e243577054d91f"
+    },
+    {
+        "path": "/media/posts/38/responsive/images-2026-12-08T192924.214-md.jpg",
+        "type": "file",
+        "md5": "3945695f9b7e03f699e243577054d91f"
+    },
+    {
+        "path": "/media/posts/38/responsive/images-2026-12-08T192924.214-sm.jpg",
+        "type": "file",
+        "md5": "f327eeccd8afff1937b0f24f322e00d8"
+    },
+    {
+        "path": "/media/posts/38/responsive/images-2026-12-08T192924.214-sm2.jpg",
+        "type": "file",
+        "md5": "363920597b844a7ad46f26cc4a5bc6de"
+    },
+    {
+        "path": "/media/posts/38/responsive/images-2026-12-08T192924.214-xl.jpg",
+        "type": "file",
+        "md5": "3945695f9b7e03f699e243577054d91f"
+    },
+    {
+        "path": "/media/posts/38/responsive/images-2026-12-08T192924.214-xs.jpg",
+        "type": "file",
+        "md5": "8cb996d9e2c56964f92032af6aeb7aac"
+    },
+    {
+        "path": "/media/posts/38/responsive/images-2026-12-08T192931.858-lg.jpg",
+        "type": "file",
+        "md5": "dfb5fb530181d1c36fc78d43e5865015"
+    },
+    {
+        "path": "/media/posts/38/responsive/images-2026-12-08T192931.858-md.jpg",
+        "type": "file",
+        "md5": "dfb5fb530181d1c36fc78d43e5865015"
+    },
+    {
+        "path": "/media/posts/38/responsive/images-2026-12-08T192931.858-sm.jpg",
+        "type": "file",
+        "md5": "dce2025cc23ac85c4e53de657574b0f2"
+    },
+    {
+        "path": "/media/posts/38/responsive/images-2026-12-08T192931.858-xs.jpg",
+        "type": "file",
+        "md5": "b006b4e1cd8aad58835b6691c8dc3e4d"
+    },
+    {
+        "path": "media/posts/39",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/39/images-2026-12-08T193400.451.jpg",
+        "type": "file",
+        "md5": "418b80a9dbed571ee3685434679703ba"
+    },
+    {
+        "path": "/media/posts/39/images-2026-12-08T193404.928.jpg",
+        "type": "file",
+        "md5": "2c25fd7e27d63ad2edf6d3427520b5d2"
+    },
+    {
+        "path": "media/posts/39/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/39/responsive/images-2026-12-08T193400.451-2xl.jpg",
+        "type": "file",
+        "md5": "2601a4e3d8d32a48cc6b446ab338cac9"
+    },
+    {
+        "path": "/media/posts/39/responsive/images-2026-12-08T193400.451-lg.jpg",
+        "type": "file",
+        "md5": "2601a4e3d8d32a48cc6b446ab338cac9"
+    },
+    {
+        "path": "/media/posts/39/responsive/images-2026-12-08T193400.451-md.jpg",
+        "type": "file",
+        "md5": "2601a4e3d8d32a48cc6b446ab338cac9"
+    },
+    {
+        "path": "/media/posts/39/responsive/images-2026-12-08T193400.451-sm.jpg",
+        "type": "file",
+        "md5": "ecad7a35217b6108052107d908d87ef0"
+    },
+    {
+        "path": "/media/posts/39/responsive/images-2026-12-08T193400.451-sm2.jpg",
+        "type": "file",
+        "md5": "9d3db8d5bb69bf6f1b7981b243f421b1"
+    },
+    {
+        "path": "/media/posts/39/responsive/images-2026-12-08T193400.451-xl.jpg",
+        "type": "file",
+        "md5": "2601a4e3d8d32a48cc6b446ab338cac9"
+    },
+    {
+        "path": "/media/posts/39/responsive/images-2026-12-08T193400.451-xs.jpg",
+        "type": "file",
+        "md5": "26d21312ef4d99bf989320daf78f42e6"
+    },
+    {
+        "path": "/media/posts/39/responsive/images-2026-12-08T193404.928-lg.jpg",
+        "type": "file",
+        "md5": "e479e298bc06b10a8d8b6250c9d510bf"
+    },
+    {
+        "path": "/media/posts/39/responsive/images-2026-12-08T193404.928-md.jpg",
+        "type": "file",
+        "md5": "e479e298bc06b10a8d8b6250c9d510bf"
+    },
+    {
+        "path": "/media/posts/39/responsive/images-2026-12-08T193404.928-sm.jpg",
+        "type": "file",
+        "md5": "86a9d231dbc333367a04de878e3ef71a"
+    },
+    {
+        "path": "/media/posts/39/responsive/images-2026-12-08T193404.928-xs.jpg",
+        "type": "file",
+        "md5": "c67c9a46e1f052c1ae595bd8d838bcb7"
+    },
+    {
         "path": "media/posts/4",
         "type": "directory",
         "md5": false
@@ -2383,6 +2658,81 @@
         "path": "/media/posts/4/responsive/images-44-xs.jpg",
         "type": "file",
         "md5": "e02342b8351588afbfe0f8aba80e8fcc"
+    },
+    {
+        "path": "media/posts/40",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/40/images-2026-12-08T193848.277.jpg",
+        "type": "file",
+        "md5": "440ec84cf574f75f635dc89ab6ddad2a"
+    },
+    {
+        "path": "/media/posts/40/images-2026-12-08T193909.865.jpg",
+        "type": "file",
+        "md5": "aac4ca6190e199bee6d030a86fd44606"
+    },
+    {
+        "path": "media/posts/40/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/40/responsive/images-2026-12-08T193848.277-lg.jpg",
+        "type": "file",
+        "md5": "1b1f90322d9b0c17c13022bc18569f42"
+    },
+    {
+        "path": "/media/posts/40/responsive/images-2026-12-08T193848.277-md.jpg",
+        "type": "file",
+        "md5": "1b1f90322d9b0c17c13022bc18569f42"
+    },
+    {
+        "path": "/media/posts/40/responsive/images-2026-12-08T193848.277-sm.jpg",
+        "type": "file",
+        "md5": "1b1f90322d9b0c17c13022bc18569f42"
+    },
+    {
+        "path": "/media/posts/40/responsive/images-2026-12-08T193848.277-xs.jpg",
+        "type": "file",
+        "md5": "fac0a5f8a49f8c41d74db535de48a99f"
+    },
+    {
+        "path": "/media/posts/40/responsive/images-2026-12-08T193909.865-2xl.jpg",
+        "type": "file",
+        "md5": "e12fab01a655f2dbcc1e80f32f1838dd"
+    },
+    {
+        "path": "/media/posts/40/responsive/images-2026-12-08T193909.865-lg.jpg",
+        "type": "file",
+        "md5": "e12fab01a655f2dbcc1e80f32f1838dd"
+    },
+    {
+        "path": "/media/posts/40/responsive/images-2026-12-08T193909.865-md.jpg",
+        "type": "file",
+        "md5": "e12fab01a655f2dbcc1e80f32f1838dd"
+    },
+    {
+        "path": "/media/posts/40/responsive/images-2026-12-08T193909.865-sm.jpg",
+        "type": "file",
+        "md5": "e12fab01a655f2dbcc1e80f32f1838dd"
+    },
+    {
+        "path": "/media/posts/40/responsive/images-2026-12-08T193909.865-sm2.jpg",
+        "type": "file",
+        "md5": "e12fab01a655f2dbcc1e80f32f1838dd"
+    },
+    {
+        "path": "/media/posts/40/responsive/images-2026-12-08T193909.865-xl.jpg",
+        "type": "file",
+        "md5": "e12fab01a655f2dbcc1e80f32f1838dd"
+    },
+    {
+        "path": "/media/posts/40/responsive/images-2026-12-08T193909.865-xs.jpg",
+        "type": "file",
+        "md5": "e12fab01a655f2dbcc1e80f32f1838dd"
     },
     {
         "path": "media/posts/5",
@@ -2792,7 +3142,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "d03a0c9dd102fb4cd5261b69f01223f1"
+        "md5": "54bae91120a708775036d5aeb964b6f5"
     },
     {
         "path": "page/3",
@@ -2802,7 +3152,17 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "3002100b98586e7733f9d67ad270fcb7"
+        "md5": "e45cf5855347fd806266e3c2eedd5e76"
+    },
+    {
+        "path": "page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/4/index.html",
+        "type": "file",
+        "md5": "85e94aed5f69a4ec3892090c5f0440dc"
     },
     {
         "path": "privacy-policy",
@@ -2832,7 +3192,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "7963b87cf562f59274a90e69ecc2e172"
+        "md5": "39902d143e7e5cf75ec653e0757d81e0"
     },
     {
         "path": "sitemap.xsl",
@@ -2882,7 +3242,7 @@
     {
         "path": "/tags/carved-wooden-doors/index.html",
         "type": "file",
-        "md5": "724026c158385c2e138d3e78b07ad1d0"
+        "md5": "2f28423e94e21379fe9b5ddfd186ae66"
     },
     {
         "path": "tags/crystal-chandeliers",
@@ -2892,7 +3252,7 @@
     {
         "path": "/tags/crystal-chandeliers/index.html",
         "type": "file",
-        "md5": "10089af9bca0c78ca94891a645586768"
+        "md5": "78de527501101cc3548c38dcc3af83ce"
     },
     {
         "path": "tags/doors-and-artistic-antiques",
@@ -2902,7 +3262,7 @@
     {
         "path": "/tags/doors-and-artistic-antiques/index.html",
         "type": "file",
-        "md5": "e417b818d304de1675c4960a1d5b0680"
+        "md5": "7173d8960b8b16519e031e515739e7ea"
     },
     {
         "path": "tags/flooring-and-parquet",
@@ -2912,7 +3272,7 @@
     {
         "path": "/tags/flooring-and-parquet/index.html",
         "type": "file",
-        "md5": "b63e932d31d3777b6c160d0a1af1611c"
+        "md5": "14f858bbe35e19ba657c39b1823f9474"
     },
     {
         "path": "tags/grand-foyers",
@@ -2922,7 +3282,7 @@
     {
         "path": "/tags/grand-foyers/index.html",
         "type": "file",
-        "md5": "7dcfb773bb5ffa2a015d532b7c9d270d"
+        "md5": "9022545837551781f888353b9f724d32"
     },
     {
         "path": "tags/herringbone-flooring",
@@ -2932,7 +3292,7 @@
     {
         "path": "/tags/herringbone-flooring/index.html",
         "type": "file",
-        "md5": "9723a1a41b4180c3e41b63d824e77426"
+        "md5": "4eebac732394f0ee353b5e2c161b10e6"
     },
     {
         "path": "tags/hidden-lighting-and-chandeliers",
@@ -2942,7 +3302,7 @@
     {
         "path": "/tags/hidden-lighting-and-chandeliers/index.html",
         "type": "file",
-        "md5": "0e114ffbf75c8fd7fc560be20a6067de"
+        "md5": "66a4635a835f224b55adb9d748b95721"
     },
     {
         "path": "tags/high-ceiling-styling",
@@ -2957,7 +3317,7 @@
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "309cb181afefc804e761690ad2f46ec9"
+        "md5": "1c7d885ab3fe7f63c6e8572bade2c4b3"
     },
     {
         "path": "tags/italian-marble-tiles",
@@ -3017,7 +3377,7 @@
     {
         "path": "/tags/villa-and-mansion-decor/index.html",
         "type": "file",
-        "md5": "66a50587170b0cef4fe3390e48cb4b54"
+        "md5": "1dfe3fb33d19a9422b01043be42e1f46"
     },
     {
         "path": "tags/vintage-artifacts",
@@ -3037,7 +3397,7 @@
     {
         "path": "/timeless-elegance-and-artistic-craftsmanship/index.html",
         "type": "file",
-        "md5": "836c77ef9d5ad990752ecbc80f920a33"
+        "md5": "775bb6ce3a6c769ebbbdcab624efb589"
     },
     {
         "path": "timeless-elegance-and-brilliant-illumination-for-every-home",
@@ -3047,7 +3407,7 @@
     {
         "path": "/timeless-elegance-and-brilliant-illumination-for-every-home/index.html",
         "type": "file",
-        "md5": "2ee9d7fcd0fdf5a8f9976a303edd8ed4"
+        "md5": "aa32b77b4fc8cceac6cd53b39df5591f"
     },
     {
         "path": "timeless-elegance-and-luxury-for-beautiful-interiors",
@@ -3087,7 +3447,7 @@
     {
         "path": "/timeless-patterns-for-elegant-and-modern-interiors/index.html",
         "type": "file",
-        "md5": "80f9fc2b3b8db4831e11e71fbd49b6bb"
+        "md5": "9aa3b181188ae7d7fc2d745fbaf1b615"
     },
     {
         "path": "transforming-everyday-spaces-into-elegant-and-comfortable-interiors",
@@ -3137,6 +3497,6 @@
     {
         "path": "/vintage-artifacts-timeless-treasures-that-bring-history-into-your-home/index.html",
         "type": "file",
-        "md5": "812e2ca040f2b9f59d40da78046bece2"
+        "md5": "f42a1a0465adb77e8f951e92daa81819"
     }
 ]
